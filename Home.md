@@ -1,8 +1,6 @@
 # How To Install:
 
-## Linux:
-
-### Create Mevislab Package CHUV/FetalMRI
+## Create Mevislab Package CHUV/FetalMRI
 
 in mevislab:
 -> File -> Run Project Wizard -> New Package
@@ -14,3 +12,15 @@ Package Name must be FetalMRI
 
 Click on Create and then Close
 
+In Mevislab -> Edit -> Preferences -> Packages
+you should see the new user package as below
+![checkpackage](https://github.com/pdeman/mevislabFetalMRI/raw/master/doc/Image/howtoinstall3.png) 
+
+if not, "play" with Create New Package and Add Existing User Packages.
+
+Once this new user package set, you have to make a symbolic link/junction with the Modules folder of the git repository.
+
+### Linux:
+
+In the folder ${YourPackagePath}/CHUV/FetalMRI
+create a symbolic link to ${YourRepositoryPath}/Modules
