@@ -33,3 +33,8 @@ In a terminal:
 Replace ${YourPackagePath} and ${YourRepositoryPath} by your corresponding path.
 If it worked, if you then type `ll` in the terminal you should see something like:
 > Modules -> ../../../${YourRepositoryPath}/Modules//
+
+In Mevislab, you may have to reload packages. either you restart mevislab, either you click on
+Mevislab -> Extras -> Reload Module Database (Clear Cache)
+
+now in the search module box of mevislab, you should be able to find the modules of this repository.
