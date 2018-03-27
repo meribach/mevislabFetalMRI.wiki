@@ -26,6 +26,7 @@ In the folder ${YourPackagePath}/CHUV/FetalMRI
 create a symbolic link to ${YourRepositoryPath}/Modules
 In a terminal:
 `cd ${YourPackagePath}/CHUV/FetalMRI
+
 ln -s ${YourRepositoryPath}/Modules Modules`
 
 Replace ${YourPackagePath} and ${YourRepositoryPath} by your corresponding path.
