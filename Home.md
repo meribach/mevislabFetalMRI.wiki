@@ -26,10 +26,10 @@ In the folder ${YourPackagePath}/CHUV/FetalMRI
 create a symbolic link to ${YourRepositoryPath}/Modules
 
 In a terminal:
-`cd ${YourPackagePath}/CHUV/FetalMRI`
+`cd ${YourPackagePath}/CHUV/FetalMRI` and
 `ln -s ${YourRepositoryPath}/Modules Modules`
 
 
 Replace ${YourPackagePath} and ${YourRepositoryPath} by your corresponding path.
 If it worked, if you then type `ll` in the terminal you should see something like:
-Modules -> ../../../${YourRepositoryPath}/Modules//
+> Modules -> ../../../${YourRepositoryPath}/Modules//
