@@ -6,6 +6,6 @@
 
 in mevislab:
 -> File -> Run Project Wizard -> Create Package
-![test](https://github.com/pdeman/mevislabFetalMRI/raw/master/doc/Image/howtoinstall.png)
+![createpackage](https://github.com/pdeman/mevislabFetalMRI/raw/master/doc/Image/howtoinstall.png)
 
 
