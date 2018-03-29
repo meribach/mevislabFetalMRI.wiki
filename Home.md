@@ -34,6 +34,11 @@ Replace ${YourPackagePath} and ${YourRepositoryPath} by your corresponding path.
 If it worked, if you then type `ll` in the terminal you should see something like:
 > Modules -> ../../../${YourRepositoryPath}/Modules//
 
+Be careful, sometimes it seems that you have to remove first the Modules folder already existing when creating the package, before adding the symbolic link. otherwise you may end with a configuration like:
+> CHUV/FetalMRI/Modules/Modules/ and in this folder like Graphics, Inventor, Macros, ML etc ...
+it must be like: 
+> CHUV/FetalMRI/Modules/ and in this folder like Graphics, Inventor, Macros, ML etc ...
+
 In Mevislab, you may have to reload packages. either you restart mevislab, either you click on
 Mevislab -> Extras -> Reload Module Database (Clear Cache)
 
