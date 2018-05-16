@@ -20,16 +20,22 @@ if not, "play" with Create New Package and Add Existing User Packages.
 
 Once this new user package set, you have to make a symbolic link/junction with the Modules folder of the git repository.
 
-### Linux:
+
 
 In the folder ${YourPackagePath}/CHUV/FetalMRI
 create a symbolic link to ${YourRepositoryPath}/Modules
 
+### Linux:
 In a terminal:
 `cd ${YourPackagePath}/CHUV/FetalMRI` and
 `ln -s ${YourRepositoryPath}/Modules Modules`
 
+### Windows:
+In a command prompt:
+`cd ${YourPackagePath}/CHUV/FetalMRI` and
+`mklink /J Modules ${YourRepositoryPath}/Modules`
 
+###back to all OS:
 Replace ${YourPackagePath} and ${YourRepositoryPath} by your corresponding path.
 If it worked, if you then type `ll` in the terminal you should see something like:
 > Modules -> ../../../${YourRepositoryPath}/Modules//
