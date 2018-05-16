@@ -35,7 +35,7 @@ In a command prompt:
 `cd ${YourPackagePath}/CHUV/FetalMRI` and
 `mklink /J Modules ${YourRepositoryPath}/Modules`
 
-###back to all OS:
+### back to all OS:
 Replace ${YourPackagePath} and ${YourRepositoryPath} by your corresponding path.
 If it worked, if you then type `ll` in the terminal you should see something like:
 > Modules -> ../../../${YourRepositoryPath}/Modules//
