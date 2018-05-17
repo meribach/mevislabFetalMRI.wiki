@@ -18,22 +18,28 @@ you should see the new user package as below
 
 if not, "play" with Create New Package and Add Existing User Packages.
 
-Once this new user package set, you have to make a symbolic link/junction with the Modules folder of the git repository.
-
-
+Once this new user package set, you have to make a symbolic link/junction with the folders of the git repository.
 
 In the folder ${YourPackagePath}/CHUV/FetalMRI
 create a symbolic link to ${YourRepositoryPath}/Modules
+create a symbolic link to ${YourRepositoryPath}/lib
+create a symbolic link to ${YourRepositoryPath}/Configuration
+create a symbolic link to ${YourRepositoryPath}/Sources
+you may have to delete first the existing folders in the package.
 
 ### Linux:
 In a terminal:
 `cd ${YourPackagePath}/CHUV/FetalMRI` and
 `ln -s ${YourRepositoryPath}/Modules Modules`
 
+same for folder Configuration, lib, and Sources
+
 ### Windows:
 In a command prompt:
-`cd ${YourPackagePath}/CHUV/FetalMRI` and
-`mklink /J Modules ${YourRepositoryPath}/Modules`
+`cd ${YourRepositoryPath}/CHUV/FetalMRI` and
+`mklink /J ${YourPackagePath}/Modules Modules`
+
+same for folder Configuration, lib, and Sources
 
 ### back to all OS:
 Replace ${YourPackagePath} and ${YourRepositoryPath} by your corresponding path.
@@ -46,6 +52,9 @@ Be careful, sometimes it seems that you have to remove first the Modules folder 
 it must be like: 
 
 > CHUV/FetalMRI/Modules/ and in this folder like Graphics, Inventor, Macros, ML etc ...
+
+If you want to create your own mevislab modules, do it in another package (your own).
+if for any reasons you have to do it in the CHUV/FetalMRI packages, please add the corresponding files to [git ignore](https://git-scm.com/docs/gitignore) or ask to push it to the git repository if you want to contribute.
 
 In Mevislab, you may have to reload packages. either you restart mevislab, either you click on
 Mevislab -> Extras -> Reload Module Database (Clear Cache)
