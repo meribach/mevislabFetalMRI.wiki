@@ -66,3 +66,8 @@ Such as ImageOrientationInterface
 # How to use
 
 The fetal mri tools can be using pure mevislab or through [frontier environment](https://www.healthcare.siemens.com/medical-imaging-it/advanced-visualization-solutions/syngo-via-frontier). 
+
+First all images have to be oriented, the voxel to world matrix will be modified to orient the brain as in the MNI space (x = axe left/right, y = axe antero/posterior and z = axe bottom/top). moreover the image will be encode with the slice thickness as the "last direction". the 0 will be the Posterior commissure. 
+
+then a mask including the brain has to be done, using a semi-automatic process.
+it has to include the whole brain. it doesn't have to be really precise but has to include the whole brain.
