@@ -41,6 +41,17 @@ Replace ${YourPackagePath} and ${YourRepositoryPath} by your corresponding path.
 If it worked, if you then type `ll` in the terminal you should see something like:
 > FetalMRI -> ../../../${YourRepositoryPath}/
 
+You will have to compile the c++ modules.
+please see Chapter 14 of the Mevislab Getting Started Documentation.
+basically, in Mevislab, go to File-> Run ToolRunner
+select one by one all folders in 
+${YourPackagePath}/Sources/ML using File->Add Files From Directories
+
+then click on select all and then click on run on selection.
+double click on each project file generated (vcxproj or cbp depending on windows or linux).
+and build each project.
+then you have to restart mevislab.
+
 If you want to create your own mevislab modules, do it in another package (your own).
 if for any reasons you have to do it in the CHUV/FetalMRI packages, please add the corresponding files to [git ignore](https://git-scm.com/docs/gitignore) or ask to push it to the git repository if you want to contribute.
 
