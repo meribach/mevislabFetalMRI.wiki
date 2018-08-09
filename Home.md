@@ -18,40 +18,28 @@ you should see the new user package as below
 
 if not, "play" with Create New Package and Add Existing User Packages.
 
-Once this new user package set, you have to make a symbolic link/junction with the folders of the git repository.
+Once this new user package set, you have to make a symbolic link/junction with the folder of the git repository.
 
-In the folder ${YourPackagePath}/CHUV/FetalMRI
-create a symbolic link to ${YourRepositoryPath}/Modules
-create a symbolic link to ${YourRepositoryPath}/lib
-create a symbolic link to ${YourRepositoryPath}/Configuration
-create a symbolic link to ${YourRepositoryPath}/Sources
-you may have to delete first the existing folders in the package.
+remove everything inside the folder FetalMRI and the folder itself.
+and create a symbolic link in ${YourPackagePath}/CHUV/ to ${YourRepositoryPath}
+
 
 ### Linux:
 In a terminal:
-`cd ${YourPackagePath}/CHUV/FetalMRI` and
-`ln -s ${YourRepositoryPath}/Modules Modules`
-
-same for folder Configuration, lib, and Sources
+`cd ${YourPackagePath}/CHUV/` and
+`rm -r FetalMRI`
+`ln -s ${YourRepositoryPath} FetalMRI`
 
 ### Windows:
 In a command prompt:
-`cd ${YourRepositoryPath}/CHUV/FetalMRI` and
-`mklink /J ${YourPackagePath}/Modules Modules`
-
-same for folder Configuration, lib, and Sources
+`cd ${YourRepositoryPath}/CHUV/` and
+`del FetalMRI`
+`mklink /J ${YourPackagePath} FetalMRI`
 
 ### back to all OS:
 Replace ${YourPackagePath} and ${YourRepositoryPath} by your corresponding path.
 If it worked, if you then type `ll` in the terminal you should see something like:
-> Modules -> ../../../${YourRepositoryPath}/Modules//
-
-Be careful, sometimes it seems that you have to remove first the Modules folder already existing when creating the package, before adding the symbolic link. otherwise you may end with a configuration like:
-> CHUV/FetalMRI/Modules/Modules/ and in this folder like Graphics, Inventor, Macros, ML etc ...
-
-it must be like: 
-
-> CHUV/FetalMRI/Modules/ and in this folder like Graphics, Inventor, Macros, ML etc ...
+> FetalMRI -> ../../../${YourRepositoryPath}/
 
 If you want to create your own mevislab modules, do it in another package (your own).
 if for any reasons you have to do it in the CHUV/FetalMRI packages, please add the corresponding files to [git ignore](https://git-scm.com/docs/gitignore) or ask to push it to the git repository if you want to contribute.
