@@ -33,7 +33,7 @@ In a terminal:
 ### Windows:
 In a command prompt:
 `cd ${YourRepositoryPath}/CHUV/` and
-`del FetalMRI` and then
+`rmdir FetalMRI /s` and then
 `mklink /J ${YourPackagePath} FetalMRI`
 
 ### back to all OS:
