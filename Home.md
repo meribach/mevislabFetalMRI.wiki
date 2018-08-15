@@ -64,6 +64,9 @@ Such as ImageOrientationInterface
 
 # How to use
 
+A html documentation can be found in the folder Documentation/Publish/ModuleReference/
+(index.html for example).
+
 The fetal mri tools can be using pure mevislab or through [frontier environment](https://www.healthcare.siemens.com/medical-imaging-it/advanced-visualization-solutions/syngo-via-frontier). The code to use it through frontier is not on the github. please contact use if you are interested.
 
 First all images have to be oriented, the voxel to world matrix will be modified to orient the brain as in the MNI space (x = axe left/right, y = axe antero/posterior and z = axe bottom/top). moreover the image will be encode with the slice thickness as the "last direction". the 0 will be the Posterior commissure. 
